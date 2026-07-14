@@ -1,1 +1,1 @@
-# UPPSC-Prelims-Open-Mock-Test_2026
+# UPPSC Prelims Open Mock Test 2026
